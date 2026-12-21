@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>OnlyRates redesign</title>
+<meta name="claude:search" content="A working redesign of a mortgage estimate website. Visitors choose a goal, adjust price and down payment on a 3D house, compare market rates, use five mortgage calculators, and request a rate in four short steps. Bright sky blue and white with a red front door, navy type and a 3D model home on every main page. Also: mortgage landing page, loan calculator, rate quote funnel.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,300..800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<button class="skip" id="skip">Skip to content</button>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#home" aria-label="OnlyRates home"><img src="img/logo-dark.svg" alt="OnlyRates" width="164" height="37"></a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav"><span></span><b>Menu</b></button>
+    <nav id="nav" aria-label="Main">
+      <a href="#buy">Buy a home</a><a href="#refinance">Refinance</a><a href="#equity">Use home equity</a><a href="#rates">Rates</a><a href="#calculators">Calculators</a><a href="#how-it-works">How it works</a>
+    </nav>
+    <a class="btn small" href="#get-my-rate">Get my rate</a>
+  </div>
+</header>
+<main id="main" tabindex="-1"><h1 class="boot">Your next home. Your numbers first.</h1></main>
+<footer>
+  <div class="wrap cols">
+    <div><img src="img/logo-light.svg" alt="OnlyRates" width="190" height="43"><p>Mortgage rates without the spam. Compare estimates on your terms.</p></div>
+    <nav aria-label="Explore"><h2>Explore</h2><a href="#buy">Buy a home</a><a href="#refinance">Refinance</a><a href="#equity">Use home equity</a><a href="#rates">Today’s rates</a><a href="#calculators">Calculators</a></nav>
+    <nav aria-label="Next steps"><h2>Next steps</h2><a href="#get-my-rate">Get my rate</a><a data-apply="footer">Apply with the lender</a><a href="#how-it-works">How it works</a><a href="#preferences">Marketing preferences</a></nav>
+    <div><h2>Licensing</h2><a href="https://origna8.redtreemtg.com/" target="_blank" rel="noopener">Origna8 Mortgage LLC</a><a href="https://www.nmlsconsumeraccess.org/EntityDetails.aspx/COMPANY/2336339" target="_blank" rel="noopener">Company NMLS #2336339</a><a href="https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/584809" target="_blank" rel="noopener">Alex Reinig, individual NMLS #584809</a><a href="https://origna8.redtreemtg.com/licensing" target="_blank" rel="noopener">Licensing information</a></div>
+  </div>
+  <div class="wrap legal"><p>OnlyRates provides mortgage estimates for informational purposes only. Pre-application estimates are not a formal Loan Estimate, loan approval, or commitment to lend. Final loan terms depend on a completed application, verification of information, underwriting review, market conditions, and lender approval.</p><p>© 2026 OnlyRates. All rights reserved.</p></div>
+</footer>
+<div class="dock" id="dock"><a class="btn" href="#get-my-rate">Get my rate</a><small>No contact details. No credit pull.</small></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
